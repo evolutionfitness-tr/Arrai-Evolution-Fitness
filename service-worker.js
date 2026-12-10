@@ -14,6 +14,8 @@ const APP_SHELL = [
   "./script.js",
   "./manifest.json",
   "./icon.svg",
+  "./icon-192.png",
+  "./icon-512.png",
   "./hero-banner.webp",
   "./hero-banner.jpg"
 ];
